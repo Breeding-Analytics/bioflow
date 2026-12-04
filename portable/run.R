@@ -12,9 +12,9 @@ api   <- "https://api.github.com/repos/Breeding-Analytics/bioflow/releases/lates
 rel   <- tryCatch(jsonlite::fromJSON(api), error = function(e) NULL)   # sin internet: se omite
 
 if (!is.null(rel) && nzchar(local) && !identical(rel$tag_name, local)) {
-  message("\n*** Hay una version nueva de bioflow: ", rel$tag_name,
+  message("\n*** New version of Bioflow: ", rel$tag_name,
           " (tienes ", local, ").")
-  message("*** Descargala desde: ", rel$html_url, "\n")
+  message("*** For download: ", rel$html_url, "\n")
   try(utils::browseURL(rel$html_url), silent = TRUE)
 }
 
