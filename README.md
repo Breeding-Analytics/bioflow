@@ -73,6 +73,15 @@ This code will install an R package named "pak" which is meant to optimize the i
 Then bioflow will be installed as an r package in your computer.
 And the last line in the code will start the application.
 
+## Portable version (Windows, no R installation needed)
+
+1) Download `bioflow-portable-win.zip` from the
+   [latest release](https://github.com/Breeding-Analytics/bioflow/releases/latest).
+2) Right-click the zip → Properties → check **Unblock** → OK.
+3) Extract it to a short path, e.g. `C:\bioflow-portable`.
+4) Double-click `iniciar.bat`. Bioflow opens in your browser.
+   Keep the black window open while using the app.
+   
 ## Cloning the repositories to contribute
 
 You can clone the development version of bioflow like this:
